@@ -39,20 +39,23 @@ composer install
 Create a new database in your local phpMyAdmin (e.g., db_reclays).
 Import the provided db_reclays.sql file into your newly created database.
 4. Environment Configuration:
-Open config/database.php and update the connection details according to your local environment:
-<?php
-$host = "localhost";
-$db_name = "db_reclays";
-$username = "root";
-$password = ""; 
+Open config/database.php and update the connection details according to your local environment
 5. Midtrans Configuration:
 To enable the payment gateway, you must insert your own Midtrans API Keys. Open checkout.php and replace the placeholder keys at the top of the file:
+
 \Midtrans\Config::$serverKey = 'YOUR_SB_SERVER_KEY'; 
+
 $clientKey = 'YOUR_SB_CLIENT_KEY';
+
 6. Run the Server:
 Start your local server (XAMPP/MAMP) and access the project via your browser: http://localhost/Project_E-Commerce
+
 ## 🔐 Administrator Access
 To manage the store, navigate to the admin login portal (/admin_login.php).
+
 Default Username: admin
+
 Default Password: password123
+
+
 Developed by Khaerul Oktafiansyah.
